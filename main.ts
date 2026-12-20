@@ -8,6 +8,10 @@ const entry =
   'human. the bowl is empty. this is not a drill. also i buried your ' +
   'left shoe for safekeeping and will reveal the location for cheese.';
 
+// Draft notes: the empty bowl comes first because that is the
+// dog's actual emergency, and the buried shoe only appears once
+// attention is secured. Cheese as ransom keeps the negotiation in
+// dog economics rather than human apology.
 // Brief cap: at most 160 characters.
 const cap = 160;
 if ([...entry].length > cap) {
