@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Revised: lowercase dog voice, cheese ransom as the closer.
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = 'human. the bowl is empty. this is not a drill. also i buried your left shoe for safekeeping and will reveal the location for cheese.';
